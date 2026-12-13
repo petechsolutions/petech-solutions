@@ -63,17 +63,26 @@ alter table public.collection_runs enable row level security;
 
 create policy "admins can read own admin record" on public.admin_users
 for select to authenticated using (user_id = (select auth.uid()));
-create policy "public can read current active jobs" on public.jobs
+create policy "public and admins can read jobs" on public.jobs
 for select to anon, authenticated
-using (status = 'active' and verification_status = 'verified' and closes_on >= (now() at time zone 'Africa/Nairobi')::date);
-create policy "admins can manage jobs" on public.jobs
-for all to authenticated
+using (
+  (status = 'active' and verification_status = 'verified' and closes_on >= (now() at time zone 'Africa/Nairobi')::date)
+  or exists (select 1 from public.admin_users a where a.user_id = (select auth.uid()))
+);
+create policy "admins can insert jobs" on public.jobs
+for insert to authenticated
+with check (exists (select 1 from public.admin_users a where a.user_id = (select auth.uid())));
+create policy "admins can update jobs" on public.jobs
+for update to authenticated
 using (exists (select 1 from public.admin_users a where a.user_id = (select auth.uid())))
-with check (exists (select 1 from public.admin_users a where a.user_id = auth.uid()));
+with check (exists (select 1 from public.admin_users a where a.user_id = (select auth.uid())));
+create policy "admins can delete jobs" on public.jobs
+for delete to authenticated
+using (exists (select 1 from public.admin_users a where a.user_id = (select auth.uid())));
 create policy "admins can manage sources" on public.job_sources
 for all to authenticated
-using (exists (select 1 from public.admin_users a where a.user_id = auth.uid()))
-with check (exists (select 1 from public.admin_users a where a.user_id = auth.uid()));
+using (exists (select 1 from public.admin_users a where a.user_id = (select auth.uid())))
+with check (exists (select 1 from public.admin_users a where a.user_id = (select auth.uid())));
 create policy "admins can read collection runs" on public.collection_runs
 for select to authenticated
 using (exists (select 1 from public.admin_users a where a.user_id = (select auth.uid())));
