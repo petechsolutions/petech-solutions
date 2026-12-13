@@ -53,6 +53,7 @@ create table if not exists public.collection_runs (
 create index if not exists jobs_public_active_idx on public.jobs (status, closes_on desc);
 create index if not exists jobs_category_idx on public.jobs (category);
 create index if not exists jobs_location_idx on public.jobs (location);
+create index if not exists jobs_source_id_idx on public.jobs (source_id);
 create index if not exists job_sources_enabled_idx on public.job_sources (is_enabled);
 
 alter table public.admin_users enable row level security;
@@ -61,13 +62,13 @@ alter table public.jobs enable row level security;
 alter table public.collection_runs enable row level security;
 
 create policy "admins can read own admin record" on public.admin_users
-for select to authenticated using (user_id = auth.uid());
+for select to authenticated using (user_id = (select auth.uid()));
 create policy "public can read current active jobs" on public.jobs
 for select to anon, authenticated
 using (status = 'active' and verification_status = 'verified' and closes_on >= (now() at time zone 'Africa/Nairobi')::date);
 create policy "admins can manage jobs" on public.jobs
 for all to authenticated
-using (exists (select 1 from public.admin_users a where a.user_id = auth.uid()))
+using (exists (select 1 from public.admin_users a where a.user_id = (select auth.uid())))
 with check (exists (select 1 from public.admin_users a where a.user_id = auth.uid()));
 create policy "admins can manage sources" on public.job_sources
 for all to authenticated
@@ -75,7 +76,7 @@ using (exists (select 1 from public.admin_users a where a.user_id = auth.uid()))
 with check (exists (select 1 from public.admin_users a where a.user_id = auth.uid()));
 create policy "admins can read collection runs" on public.collection_runs
 for select to authenticated
-using (exists (select 1 from public.admin_users a where a.user_id = auth.uid()));
+using (exists (select 1 from public.admin_users a where a.user_id = (select auth.uid())));
 
 create or replace function public.archive_expired_jobs()
 returns integer language plpgsql security definer set search_path = public
