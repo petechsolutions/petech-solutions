@@ -42,7 +42,8 @@
     const response = await fetch('https://raw.githubusercontent.com/petechsolutions/petech-solutions/main/jobs.json', {cache:'no-cache'});
     if (!response.ok) throw new Error('Unable to load');
     const data = await response.json();
-    jobs = Array.isArray(data) ? data : [];
+    const manual = await fetch('https://raw.githubusercontent.com/petechsolutions/petech-solutions/main/manual-jobs.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : []).catch(() => []);
+    jobs = [...(Array.isArray(data) ? data : []), ...(Array.isArray(manual) ? manual : [])];
     render();
   } catch (_) {
     list.textContent = 'Vacancies could not be loaded. Please try again or visit the recruitment websites below.';
