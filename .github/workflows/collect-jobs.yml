@@ -13,6 +13,9 @@ jobs:
       - name: Collect public PSC adverts
         continue-on-error: true
         run: python3 scripts/collect_jobs.py
+      - name: Collect private-sector vacancies
+        continue-on-error: true
+        run: python3 scripts/collect_private_jobs.py
       - name: Remove expired listings
         run: python3 scripts/expire_jobs.py
       - name: Commit updated listings
@@ -21,5 +24,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add jobs.json
-          git commit -m "Update PSC vacancy listings"
+          git commit -m "Update vacancy listings"
           git push
