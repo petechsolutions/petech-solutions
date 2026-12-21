@@ -39,7 +39,7 @@
   }
   sector.addEventListener('change', render);
   try {
-    const response = await fetch('jobs.json', {cache:'no-cache'});
+    const response = await fetch('https://raw.githubusercontent.com/petechsolutions/petech-solutions/main/jobs.json', {cache:'no-cache'});
     if (!response.ok) throw new Error('Unable to load');
     const data = await response.json();
     jobs = Array.isArray(data) ? data : [];
