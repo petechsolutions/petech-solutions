@@ -16,5 +16,5 @@ el('job-form').onsubmit=e=>{e.preventDefault();const j={};fields.forEach(k=>j[k]
  if(editing<0)jobs.push(j);else jobs[editing]=j;clear();render();el('status').textContent='Local changes ready to export.';};
 el('cancel').onclick=clear;
 el('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(jobs,null,2)+'\n'],{type:'application/json'}));a.download='jobs.json';a.click();URL.revokeObjectURL(a.href);};
-try{const r=await fetch('jobs.json',{cache:'no-cache'});if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data))throw Error();jobs=data;render();}catch(_){el('status').textContent='Could not load current listings. Reload before making changes.';el('export').disabled=true;}
+try{const r=await fetch('https://raw.githubusercontent.com/petechsolutions/petech-solutions/main/jobs.json',{cache:'no-cache'});if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data))throw Error();jobs=data;render();}catch(_){el('status').textContent='Could not load current listings. Reload before making changes.';el('export').disabled=true;}
 })();
