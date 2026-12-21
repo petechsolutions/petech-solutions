@@ -1,52 +1,662 @@
 [
   {
-    "title": "Chief",
+    "title": "Chief[3]",
     "employer": "State Department for Internal Security and National Administration",
-    "advert": "232/2026",
     "location": "Kenya",
     "sector": "government",
     "deadline": "2027-01-12",
     "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc"
+    "source": "psc",
+    "advert": "232/2026"
   },
   {
-    "title": "Assistant Chief",
+    "title": "Assistant Chief[2]",
     "employer": "State Department for Internal Security and National Administration",
-    "advert": "233/2026",
     "location": "Kenya",
     "sector": "government",
     "deadline": "2027-01-12",
     "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc"
+    "source": "psc",
+    "advert": "233/2026"
   },
   {
-    "title": "State Counsel",
+    "title": "State Counsel[2]",
     "employer": "Office of the Attorney General and Department of Justice",
-    "advert": "234/2026",
     "location": "Kenya",
     "sector": "government",
     "deadline": "2027-01-12",
     "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc"
+    "source": "psc",
+    "advert": "234/2026"
   },
   {
     "title": "Legal Assistant III",
     "employer": "Office of the Attorney General and Department of Justice",
-    "advert": "235/2026",
     "location": "Kenya",
     "sector": "government",
     "deadline": "2027-01-12",
     "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc"
+    "source": "psc",
+    "advert": "235/2026"
   },
   {
-    "title": "Pensions Officer II",
+    "title": "Pensions Officer[2]",
     "employer": "The National Treasury",
-    "advert": "236/2026",
     "location": "Kenya",
     "sector": "government",
     "deadline": "2027-01-12",
     "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc"
+    "source": "psc",
+    "advert": "236/2026"
+  },
+  {
+    "title": "Investment Officer II",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "237/2026"
+  },
+  {
+    "title": "Supply Chain Management Officer[2]",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "238/2026"
+  },
+  {
+    "title": "Program Officer",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "239/2026"
+  },
+  {
+    "title": "Engineer[2] Water",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "240/2026"
+  },
+  {
+    "title": "Engineering Technician–Water & Sewerages",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "241/2026"
+  },
+  {
+    "title": "Geologist[2]",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "242/2026"
+  },
+  {
+    "title": "Hydrologist[2]",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "243/2026"
+  },
+  {
+    "title": "Hydrologist Assistant",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "244/2026"
+  },
+  {
+    "title": "Chemist",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "245/2026"
+  },
+  {
+    "title": "Trans Boundary Water Resources Officer",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "246/2026"
+  },
+  {
+    "title": "Water & Sanitation Officer II",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "247/2026"
+  },
+  {
+    "title": "Engineer II - Electrical",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "248/2026"
+  },
+  {
+    "title": "Inspector II Electrical",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "249/2026"
+  },
+  {
+    "title": "Engineering II- Mechanical",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "250/2026"
+  },
+  {
+    "title": "Inspector Mechanical",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "251/2026"
+  },
+  {
+    "title": "Human Resource Management & Development Officer II",
+    "employer": "State Department for Public Service and Human Capital Development",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "252/2026"
+  },
+  {
+    "title": "Assistant Director, Civilian Security",
+    "employer": "State Department for Internal Security and National Administration",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "194/2026"
+  },
+  {
+    "title": "Deputy Director, Macro and Fiscal Policy",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "195/2026"
+  },
+  {
+    "title": "Director - Supply Chain Management",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "196/2026"
+  },
+  {
+    "title": "Director Programmes - Project Origination",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "197/2026"
+  },
+  {
+    "title": "Director Programmes (Monitoring, Evaluation and Research)",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "198/2026"
+  },
+  {
+    "title": "Director Programmes (Project Facilitation Funds and Partnerships)",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "199/2026"
+  },
+  {
+    "title": "Director Programmes (Transactions and Contract Administration)",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "200/2026"
+  },
+  {
+    "title": "Senior Deputy Director Assets and Liabilities Management",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "201/2026"
+  },
+  {
+    "title": "Senior Deputy Director Investment -GIPE",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "202/2026"
+  },
+  {
+    "title": "Senior Deputy Director Investment - PIM",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "203/2026"
+  },
+  {
+    "title": "Deputy Director Asset and Liability Management",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "204/2026"
+  },
+  {
+    "title": "Assistant Director Assets and Liabilities Management",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "205/2026"
+  },
+  {
+    "title": "Senior Deputy Director Programmes",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "206/2026"
+  },
+  {
+    "title": "Deputy Director Programmes",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "207/2026"
+  },
+  {
+    "title": "Assistant Director Programmes",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "208/2026"
+  },
+  {
+    "title": "Secretar, Human Resource Information Services",
+    "employer": "State Department for Public Service and Human Capital Development",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "209/2026"
+  },
+  {
+    "title": "Director, Human Resource and Development",
+    "employer": "State Department for Public Service and Human Capital Development",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "210/2026"
+  },
+  {
+    "title": "Deputy Director, Public Service Reforms",
+    "employer": "State Department for Public Service and Human Capital Development",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "211/2026"
+  },
+  {
+    "title": "Secretary, ICT",
+    "employer": "State Department for ICT and The Digital Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "212/2026"
+  },
+  {
+    "title": "Director - ICT",
+    "employer": "State Department for ICT and The Digital Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "213/2026"
+  },
+  {
+    "title": "Deputy Director, ICT",
+    "employer": "State Department for ICT and The Digital Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "214/2026"
+  },
+  {
+    "title": "Assistant Director ICT",
+    "employer": "State Department for ICT and The Digital Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "215/2026"
+  },
+  {
+    "title": "Secretary Agriculture (Research and Innovation)",
+    "employer": "State Department for Agriculture",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "216/2026"
+  },
+  {
+    "title": "Principal Lecturer",
+    "employer": "State Department for Agriculture",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "217/2026"
+  },
+  {
+    "title": "Senior Principal Instructor",
+    "employer": "State Department for Industry",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "218/2026"
+  },
+  {
+    "title": "Secretary - Youth Development",
+    "employer": "State Department for Youth Affairs and Creative Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "219/2026"
+  },
+  {
+    "title": "Secretary, Creative Services",
+    "employer": "State Department for Youth Affairs and Creative Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "220/2026"
+  },
+  {
+    "title": "Director, Creative Services",
+    "employer": "State Department for Youth Affairs and Creative Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "221/2026"
+  },
+  {
+    "title": "Director, Film Services",
+    "employer": "State Department for Youth Affairs and Creative Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "222/2026"
+  },
+  {
+    "title": "Deputy Director, Film Services",
+    "employer": "State Department for Youth Affairs and Creative Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "223/2026"
+  },
+  {
+    "title": "Deputy Director, Creative Services",
+    "employer": "State Department for Youth Affairs and Creative Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "224/2026"
+  },
+  {
+    "title": "Assistant Director, Film Services",
+    "employer": "State Department for Youth Affairs and Creative Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "225/2026"
+  },
+  {
+    "title": "Assistant Director, Creative Services",
+    "employer": "State Department for Youth Affairs and Creative Economy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "226/2026"
+  },
+  {
+    "title": "Director Government Clearing Services",
+    "employer": "State Department for Shipping and Maritime Affairs",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "227/2026"
+  },
+  {
+    "title": "Chief Principal Geo-Physicist",
+    "employer": "State Department for Energy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "228/2026"
+  },
+  {
+    "title": "Chief Principal Geo Chemist",
+    "employer": "State Department for Energy",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "229/2026"
+  },
+  {
+    "title": "Assistant Director Social Development",
+    "employer": "State Department for Social Protection and Senior Citizens Affairs",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "230/2026"
+  },
+  {
+    "title": "Chief Land Registrar",
+    "employer": "State Department for Lands and Physical Planning",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "231/2026"
+  },
+  {
+    "title": "Senior Relationship Manager, Infrastructure & Energy",
+    "employer": "KCB Bank Kenya Limited",
+    "location": "Location not specified · Kenya",
+    "sector": "private",
+    "deadline": "2027-01-01",
+    "url": "https://www.ajiraplex.com/jobs/senior-relationship-manager-infrastructure-energy-kcb-bank-kenya-limited-3f7b3475fb7d?utm_source=petech-solutions&utm_medium=partner_feed&utm_campaign=ajiraplex_jobs",
+    "source": "ajiraplex",
+    "source_id": "3f7b3475-fb7d-44a7-b682-cdd16fad2898"
+  },
+  {
+    "title": "Senior Manager, Monitoring, Evaluation and Assurance",
+    "employer": "KCB Bank Kenya Limited",
+    "location": "Location not specified · Kenya",
+    "sector": "private",
+    "deadline": "2027-01-01",
+    "url": "https://www.ajiraplex.com/jobs/senior-manager-monitoring-evaluation-and-assurance-kcb-bank-kenya-limited-0326194ffeca?utm_source=petech-solutions&utm_medium=partner_feed&utm_campaign=ajiraplex_jobs",
+    "source": "ajiraplex",
+    "source_id": "0326194f-feca-4d1f-a5c4-5c1762846239"
+  },
+  {
+    "title": "Branch Manager, KCB Kilimani Platinum Centre",
+    "employer": "KCB Bank Kenya Limited",
+    "location": "Nairobi, Kenya",
+    "sector": "private",
+    "deadline": "2027-01-01",
+    "url": "https://www.ajiraplex.com/jobs/branch-manager-kcb-kilimani-platinum-centre-kcb-bank-kenya-limited-nairobi-ac6559610211?utm_source=petech-solutions&utm_medium=partner_feed&utm_campaign=ajiraplex_jobs",
+    "source": "ajiraplex",
+    "source_id": "ac655961-0211-48a9-b2b1-80bd45af1b59"
+  },
+  {
+    "title": "Relationship Manager, Trustee Services",
+    "employer": "KCB Bank Kenya Limited",
+    "location": "Location not specified · Kenya",
+    "sector": "private",
+    "deadline": "2027-01-01",
+    "url": "https://www.ajiraplex.com/jobs/relationship-manager-trustee-services-kcb-bank-kenya-limited-452b717fb15f?utm_source=petech-solutions&utm_medium=partner_feed&utm_campaign=ajiraplex_jobs",
+    "source": "ajiraplex",
+    "source_id": "452b717f-b15f-4126-a394-877b66153772"
+  },
+  {
+    "title": "Pension Liaison Manager (DB Pension Scheme)",
+    "employer": "KCB Bank Kenya Limited",
+    "location": "Location not specified · Kenya",
+    "sector": "private",
+    "deadline": "2027-01-01",
+    "url": "https://www.ajiraplex.com/jobs/pension-liaison-manager-db-pension-scheme-kcb-bank-kenya-limited-cc8dea0f475e?utm_source=petech-solutions&utm_medium=partner_feed&utm_campaign=ajiraplex_jobs",
+    "source": "ajiraplex",
+    "source_id": "cc8dea0f-475e-48a2-9b46-aab760f926c1"
+  },
+  {
+    "title": "Relationship Manager Custody Services",
+    "employer": "KCB Bank Kenya Limited",
+    "location": "Location not specified · Kenya",
+    "sector": "private",
+    "deadline": "2027-01-01",
+    "url": "https://www.ajiraplex.com/jobs/relationship-manager-custody-services-kcb-bank-kenya-limited-6ed98176a3ae?utm_source=petech-solutions&utm_medium=partner_feed&utm_campaign=ajiraplex_jobs",
+    "source": "ajiraplex",
+    "source_id": "6ed98176-a3ae-4a91-920f-28c20f0ec2f1"
+  },
+  {
+    "title": "Senior Relationship Manager - Trustee Services",
+    "employer": "KCB Bank Kenya Limited",
+    "location": "Location not specified · Kenya",
+    "sector": "private",
+    "deadline": "2027-01-01",
+    "url": "https://www.ajiraplex.com/jobs/senior-relationship-manager-trustee-services-kcb-bank-kenya-limited-08ba6ff97df7?utm_source=petech-solutions&utm_medium=partner_feed&utm_campaign=ajiraplex_jobs",
+    "source": "ajiraplex",
+    "source_id": "08ba6ff9-7df7-43a7-82a1-29637f34811a"
   }
 ]
