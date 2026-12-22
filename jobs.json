@@ -1,215 +1,5 @@
 [
   {
-    "title": "Chief[3]",
-    "employer": "State Department for Internal Security and National Administration",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "232/2026"
-  },
-  {
-    "title": "Assistant Chief[2]",
-    "employer": "State Department for Internal Security and National Administration",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "233/2026"
-  },
-  {
-    "title": "State Counsel[2]",
-    "employer": "Office of the Attorney General and Department of Justice",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "234/2026"
-  },
-  {
-    "title": "Legal Assistant III",
-    "employer": "Office of the Attorney General and Department of Justice",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "235/2026"
-  },
-  {
-    "title": "Pensions Officer[2]",
-    "employer": "The National Treasury",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "236/2026"
-  },
-  {
-    "title": "Investment Officer II",
-    "employer": "The National Treasury",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "237/2026"
-  },
-  {
-    "title": "Supply Chain Management Officer[2]",
-    "employer": "The National Treasury",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "238/2026"
-  },
-  {
-    "title": "Program Officer",
-    "employer": "The National Treasury",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "239/2026"
-  },
-  {
-    "title": "Engineer[2] Water",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "240/2026"
-  },
-  {
-    "title": "Engineering Technician–Water & Sewerages",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "241/2026"
-  },
-  {
-    "title": "Geologist[2]",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "242/2026"
-  },
-  {
-    "title": "Hydrologist[2]",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "243/2026"
-  },
-  {
-    "title": "Hydrologist Assistant",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "244/2026"
-  },
-  {
-    "title": "Chemist",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "245/2026"
-  },
-  {
-    "title": "Trans Boundary Water Resources Officer",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "246/2026"
-  },
-  {
-    "title": "Water & Sanitation Officer II",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "247/2026"
-  },
-  {
-    "title": "Engineer II - Electrical",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "248/2026"
-  },
-  {
-    "title": "Inspector II Electrical",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "249/2026"
-  },
-  {
-    "title": "Engineering II- Mechanical",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "250/2026"
-  },
-  {
-    "title": "Inspector Mechanical",
-    "employer": "State Department for Water and Sanitation",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "251/2026"
-  },
-  {
-    "title": "Human Resource Management & Development Officer II",
-    "employer": "State Department for Public Service and Human Capital Development",
-    "location": "Kenya",
-    "sector": "government",
-    "deadline": "2027-01-12",
-    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-    "source": "psc",
-    "advert": "252/2026"
-  },
-  {
     "title": "Assistant Director, Civilian Security",
     "employer": "State Department for Internal Security and National Administration",
     "location": "Kenya",
@@ -588,6 +378,216 @@
     "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
     "source": "psc",
     "advert": "231/2026"
+  },
+  {
+    "title": "Chief[3]",
+    "employer": "State Department for Internal Security and National Administration",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "232/2026"
+  },
+  {
+    "title": "Assistant Chief[2]",
+    "employer": "State Department for Internal Security and National Administration",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "233/2026"
+  },
+  {
+    "title": "State Counsel[2]",
+    "employer": "Office of the Attorney General and Department of Justice",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "234/2026"
+  },
+  {
+    "title": "Legal Assistant III",
+    "employer": "Office of the Attorney General and Department of Justice",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "235/2026"
+  },
+  {
+    "title": "Pensions Officer[2]",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "236/2026"
+  },
+  {
+    "title": "Investment Officer II",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "237/2026"
+  },
+  {
+    "title": "Supply Chain Management Officer[2]",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "238/2026"
+  },
+  {
+    "title": "Program Officer",
+    "employer": "The National Treasury",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "239/2026"
+  },
+  {
+    "title": "Engineer[2] Water",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "240/2026"
+  },
+  {
+    "title": "Engineering Technician–Water & Sewerages",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "241/2026"
+  },
+  {
+    "title": "Geologist[2]",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "242/2026"
+  },
+  {
+    "title": "Hydrologist[2]",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "243/2026"
+  },
+  {
+    "title": "Hydrologist Assistant",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "244/2026"
+  },
+  {
+    "title": "Chemist",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "245/2026"
+  },
+  {
+    "title": "Trans Boundary Water Resources Officer",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "246/2026"
+  },
+  {
+    "title": "Water & Sanitation Officer II",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "247/2026"
+  },
+  {
+    "title": "Engineer II - Electrical",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "248/2026"
+  },
+  {
+    "title": "Inspector II Electrical",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "249/2026"
+  },
+  {
+    "title": "Engineering II- Mechanical",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "250/2026"
+  },
+  {
+    "title": "Inspector Mechanical",
+    "employer": "State Department for Water and Sanitation",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "251/2026"
+  },
+  {
+    "title": "Human Resource Management & Development Officer II",
+    "employer": "State Department for Public Service and Human Capital Development",
+    "location": "Kenya",
+    "sector": "government",
+    "deadline": "2027-01-12",
+    "url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+    "source": "psc",
+    "advert": "252/2026"
   },
   {
     "title": "Senior Relationship Manager, Infrastructure & Energy",
